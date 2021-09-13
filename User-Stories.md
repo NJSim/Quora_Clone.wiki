@@ -23,7 +23,7 @@ So that I can try again without needing to refill forms I entered valid data int
 ### Demo User
 [placeholder]
 
-## Log Out
+### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying login page.
