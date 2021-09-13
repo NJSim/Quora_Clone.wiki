@@ -1,13 +1,6 @@
 # Welcome to the Quora_Clone wiki!
 
-Our application, <insert name here>, is a Quora clone application that will include
-* Questions
-* Answers/comments on answers
-* Search Questions
-* Topics/Tags
-* Bonus: Upvotes, order questions by popularity
-* Bonus: Replies to comments
-* Bonus: Report/Flag inappropriate content
+Mora, a Quora clone, is a social media application that allows users to publicly ask questions and answers and comments on post related to movies.
 
 ## [Feature List](https://github.com/NJSim/Quora_Clone/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
