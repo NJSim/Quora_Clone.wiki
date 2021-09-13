@@ -31,11 +31,11 @@ So that I can try again without needing to refill forms I entered valid data int
 
 ## Questions
 
-### Create Question
+### Create Questions
 * As a logged in user, I want to be able to post new questions.
   * When I'm on the _/new-question_ page: I can write and submit a new question and specify tags
 
-### Delete Question
+### Delete Questions
 * As a logged in user, I want to be able to delete questions posted by me only.
   * When I'm on the _/questions/:questionId_ page: I can delete question
 
@@ -45,10 +45,10 @@ So that I can try again without needing to refill forms I entered valid data int
 
 ## Answers
 
-### Create Answer 
+### Create Answers
 * As a logged in user, I want to be able to post new answer.
   * When I'm on the _/questions/:questionId/new-answer_ page: I can write and submit a new answer to the specified question
 
-### Delete Answer
+### Delete Answers
 * As a logged in user, I want to be able to delete answers posted by me only.
   * When I'm on the _/answers/:answerId_ page: I can delete question
