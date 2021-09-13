@@ -6,33 +6,33 @@
 * Logged in users are directed to their profile page which displays their homepage based on their Likes/Interests.
 * Logged out users are directed to a page displaying several recent questions.
 
-### 2. Questions
+## 2. Questions
 * Logged in users can post questions.
 * Logged in users can edit and delete their own questions.
 * All users can view a sampling of the most recent questions posts.
 
-### 3. Answers
+## 3. Answers
 * Logged in users can answer questions.
 * Logged in users can edit and delete their own answers.
 
-### 4. Search Questions
+## 4. Search Questions
 * Logged in users can search questions by tags.
 * Logged in users can search questions by keywords (regex).
 
-### 5. Topics/Tags
+## 5. Topics/Tags
 * Logged in users can choose tags assigned to their questions
 * Logged in users can edit and delete their own tags.
 * When posting questions, users are prompted to choose 1 or more tags.
 
-### Bonus 1: Upvotes, order questions by popularity
+## Bonus 1: Upvotes, order questions by popularity
 * Logged in users can upvote or downvote questions.
 * Logged in users can upvote or downvote answers.
 * All users can order questions by popularity or post date.
 
-### Bonus 2: Replies to comments
+## Bonus 2: Replies to comments
 * Logged in users can reply to answers using comments.
 * Logged in users can edit and delete their own comments.
 
-### Bonus 3: Report/Flag inappropriate content
+## Bonus 3: Report/Flag inappropriate content
 * Logged in users can report/flag content.
 
