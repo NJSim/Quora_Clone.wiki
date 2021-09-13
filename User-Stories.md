@@ -1,4 +1,8 @@
-## Sign Up
+# User Stories
+
+## Users
+
+### Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 When I'm on the /signup page:
 * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -7,7 +11,7 @@ When I'm on the /signup page:
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-## Log In
+### Log In
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * When I'm on the /login page:
 * I would like to be able to enter my email and password on a clearly laid out form.
@@ -16,28 +20,35 @@ So that I can try again without needing to refill forms I entered valid data int
 I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 So that I can try again without needing to refill forms I entered valid data into.
 
-## Question
-* As a logged in user, I want to be able to post new questions.
-  * When I'm on the _/new-question_ page: I can write and submit a new question and specify tags
-  
-## Answer 
-* As a logged in user, I want to be able to post new answer.
-  * When I'm on the _/questions/:questionId/new-answer_ page: I can write and submit a new answer to the specified question
-
-## Delete Question
-* As a logged in user, I want to be able to delete questions posted by me only.
-  * When I'm on the _/questions/:questionId_ page: I can delete question
-
-## Delete Answer
-* As a logged in user, I want to be able to delete answers posted by me only.
-  * When I'm on the _/answers/:answerId_ page: I can delete question
-
-## Search Questions
-* As a logged in user, I want to be able to search questions
-  * When I'm on the _/_ page: I can search questions
+### Demo User
+[placeholder]
 
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying login page.
       * So that I can easily log out to keep my information secure.
+
+## Questions
+
+### Create Question
+* As a logged in user, I want to be able to post new questions.
+  * When I'm on the _/new-question_ page: I can write and submit a new question and specify tags
+
+### Delete Question
+* As a logged in user, I want to be able to delete questions posted by me only.
+  * When I'm on the _/questions/:questionId_ page: I can delete question
+
+### Search Questions
+* As a logged in user, I want to be able to search questions
+  * When I'm on the _/_ page: I can search questions
+
+## Answers
+
+### Create Answer 
+* As a logged in user, I want to be able to post new answer.
+  * When I'm on the _/questions/:questionId/new-answer_ page: I can write and submit a new answer to the specified question
+
+### Delete Answer
+* As a logged in user, I want to be able to delete answers posted by me only.
+  * When I'm on the _/answers/:answerId_ page: I can delete question
