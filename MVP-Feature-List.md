@@ -24,6 +24,9 @@
 * Logged in users can edit and delete their own tags.
 * When posting questions, users are prompted to choose 1 or more tags.
 
+## 6. Production README
+* [placeholder]
+
 ## Bonus 1: Upvotes, order questions by popularity
 * Logged in users can upvote or downvote questions.
 * Logged in users can upvote or downvote answers.
