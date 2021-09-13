@@ -18,4 +18,26 @@ So that I can try again without needing to refill forms I entered valid data int
 
 ## Question
 * As a logged in user, I want to be able to post new questions.
-* * When I'm on the _/new-question_ page: I can write and submit a new question and specify tags
+  * When I'm on the _/new-question_ page: I can write and submit a new question and specify tags
+  
+## Answer 
+* As a logged in user, I want to be able to post new answer.
+  * When I'm on the _/questions/:questionId/new-answer_ page: I can write and submit a new answer to the specified question
+
+## Delete Question
+* As a logged in user, I want to be able to delete questions posted by me only.
+  * When I'm on the _/questions/:questionId_ page: I can delete question
+
+## Delete Answer
+* As a logged in user, I want to be able to delete answers posted by me only.
+  * When I'm on the _/answers/:answerId_ page: I can delete question
+
+## Search Questions
+* As a logged in user, I want to be able to search questions
+  * When I'm on the _/_ page: I can search questions
+
+## Log Out
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  * While on any page of the site:
+    * I can log out of my account and be redirected to a page displaying login page.
+      * So that I can easily log out to keep my information secure.
