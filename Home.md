@@ -51,7 +51,7 @@ List of features needed for the minimum viable product, MVP
 * Logged in users can report/flag content.
 
 
-## User Stories and Acceptance Criteria
+## [User Stories and Acceptance Criteria](https://github.com/NJSim/Quora_Clone/wiki/User-Stories)
 
 ### Sign Up
 As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
