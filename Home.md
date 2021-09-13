@@ -1,4 +1,4 @@
-# Welcome to the Quora_Clone wiki!
+test # Welcome to the Quora_Clone wiki!
 
 Our application, <insert name here>, is a Quora clone application that will include
 * Questions
@@ -8,7 +8,7 @@ Our application, <insert name here>, is a Quora clone application that will incl
 * Bonus: Upvotes, order questions by popularity
 * Bonus: Replies to comments
 * Bonus: Report/Flag inappropriate content
-test1
+
 ## Feature List
 
 ### 1. New account creation, log in, log out, and guest/demo login
