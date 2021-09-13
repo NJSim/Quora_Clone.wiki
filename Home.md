@@ -9,7 +9,7 @@ Our application, <insert name here>, is a Quora clone application that will incl
 * Bonus: Replies to comments
 * Bonus: Report/Flag inappropriate content
 
-Feature List
+[Feature List](https://github.com/NJSim/Quora_Clone/wiki/MVP-Feature-List)
 
 ### 1. New account creation, log in, log out, and guest/demo login
 
