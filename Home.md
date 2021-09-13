@@ -1,4 +1,4 @@
-test # Welcome to the Quora_Clone wiki!
+# Welcome to the Quora_Clone wiki!
 
 Our application, <insert name here>, is a Quora clone application that will include
 * Questions
