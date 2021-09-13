@@ -10,6 +10,7 @@ Our application, <insert name here>, is a Quora clone application that will incl
 * Bonus: Report/Flag inappropriate content
 
 ## [Feature List](https://github.com/NJSim/Quora_Clone/wiki/MVP-Feature-List)
+List of features needed for the minimum viable product, MVP
 
 ### 1. New account creation, log in, log out, and guest/demo login
 
