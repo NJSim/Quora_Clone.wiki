@@ -29,15 +29,15 @@
 ## 6. Production README
 * [placeholder]
 
-## Bonus 1: Upvotes, order questions by popularity
+## 7. Bonus 1: Upvotes, order questions by popularity
 * Logged in users can upvote or downvote questions.
 * Logged in users can upvote or downvote answers.
 * All users can order questions by popularity or post date.
 
-## Bonus 2: Replies to comments
+## 8. Bonus 2: Replies to comments
 * Logged in users can reply to answers using comments.
 * Logged in users can edit and delete their own comments.
 
-## Bonus 3: Report/Flag inappropriate content
+## 9. Bonus 3: Report/Flag inappropriate content
 * Logged in users can report/flag content.
 
