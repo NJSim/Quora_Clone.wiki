@@ -6,7 +6,7 @@
 * Users can use a demo log in to try the site. (guest demo login)
 * Users can't use certain features without logging in.
 * Logged in users are directed to their profile page which displays their homepage based on their likes/interests.
-* Logged out users are directed to a page displaying several recent questions.
+* Logged out users are directed to a page displaying several recent questions. <----(or redirected to login page?)
 
 ## 2. Questions
 * Logged in users can post questions.
