@@ -38,16 +38,17 @@
 * As a logged in user, I want to be able to post new questions.
   * While on any page of the site: 
     * I can find "Add question" button on the right end of the navigation bar. 
-    * I can click on the "Add question button and a modal will show up with a field to enter my question.
+    * I can click on the "Add question button and it will take me to `/new-question` page, where a modal will show up with a field to enter my question.
     * While entering my question, a dropdown will show below the questions field to suggest similar questions.
     * When I am done with my question, I can click "Add question" on the bottom right of the modal to move on to the topic modal.
-    * After selecting the appropriate topics for my question, I can click "done" and my question will be submitted.
+    * After selecting the appropriate topics for my question, I can click "done" on the bottom right and my question will be submitted.
 
 ### Delete Questions
 * As a logged in user, I want to be able to delete my questions.
-
-  ~~* When I'm on the `/questions/:questionId` page:~~ 
-    ~~* I can delete question.~~
+```
+  * When I'm on the `/questions/:questionId` page:
+    * I can delete question.
+```
 
 ### Search Questions
 * As a logged in user, I want to be able to search questions.
