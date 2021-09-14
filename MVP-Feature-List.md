@@ -22,7 +22,7 @@
 * Logged in users can search questions by keywords (regex).
 
 ## 5. Topics/Tags
-* Logged in users can choose tags assigned to their questions
+* Logged in users can choose tags assigned to their questions.
 * Logged in users can edit and delete their own tags.
 * When posting questions, users are prompted to choose 1 or more tags.
 
