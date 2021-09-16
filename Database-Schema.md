@@ -1,4 +1,3 @@
-# Database Schema
 ### database configuration
     * "database": "mora_development"
     * "username": "mora_development_app",
