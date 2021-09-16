@@ -3,17 +3,17 @@
     * "username": "mora_development_app",
     * "password": "password",
 ### migration/seeding sequence
-    * topics
+    * categories
     * users
     * questions
-    * question_topics
+    * questions_categories
     * answers
     * comments
 ## `users`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
-| user_name | varchar(50) | not null  |
+| user_name | varchar(50) | not null, unique  |
 | email | varchar(255) | not null, unique |
 | occupation | varchar(100) |   |
 | hashed_password | varchar(255) | not null |
@@ -25,16 +25,13 @@
 | ------------- | ------------- | ------------- |
 | id  | int  | pk, not null, unique  |
 | user_id  | int  | fk, references users table(id), not null |
-| title | text | not null, max length 500 |
-| description | text | |
+| title | text | not null, max length 1000 |
 | votes | int | default 0, not negative |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id is foreign key, references user table(id), relation is one to many 
   * One question belongs to one user
   * One user has many questions
-* TBD : type of title is text or varchar? max length?
-* TBD : description nullable?
 ## `answers`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
@@ -42,7 +39,7 @@
 | user_id  | int  | fk, references users table(id), not null |
 | question_id  | int  | fk, references questions table(id), not null |
 | content | text  | not null  |
-| votes | int | default 0, not negative |
+| votes | int | default 0|
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id is foreign key, references user table(id), relation is one to many 
@@ -66,7 +63,7 @@
 * answer_id is foreign key, references answers table(id), relation is one to many 
   * One comment belongs to one answer
   * One answer has many comments
-## `topics`
+## `categories`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 |id  | int  | pk, not null, unique  |
@@ -74,23 +71,23 @@
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * [enum data type please reference here](https://www.postgresql.org/docs/9.1/datatype-enum.html) 
-* TBD topic details
-## `question_topics`
+* category_list = [drama, horror, action, romance, thriller, documentary, reality shows ,science fiction, comedy , other]
+## `question_categories `
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 |id  | int  | pk, not null, unique  |
 | question_id  | int  | fk, references questions table(id), not null |
-| topic_id  | int  | fk, references topics table(id), not null |
+| category_id  | int  | fk, references categories table(id), not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
-* This is a join table, define the relationship between questions and topics is many to many
-  *  Question.belongsToMany(Topic, {
-     through: "questions_topics",
+* This is a join table, define the relationship between questions and categories is many to many
+  *  Question.belongsToMany(Category, {
+     through: "questions_categories
      foreignKey: "question_id",
-     otherKey: "topic_id"
+     otherKey: "category_id"
      });
-  *  Topic.belongsToMany(Question, {
-     through: "questions_topics",
-     foreignKey: "topic_id",
+  *  Category.belongsToMany(Question, {
+     through: "questions_categories",
+     foreignKey: "category_id",
      otherKey: "question_id"
      });
