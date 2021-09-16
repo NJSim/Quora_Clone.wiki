@@ -1,4 +1,13 @@
 # Database Schema
+### database name 
+    * mora
+### migration/seeding sequence
+    * topics
+    * users
+    * questions
+    * question_topics
+    * answers
+    * comments
 ## `users`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
@@ -76,7 +85,7 @@
 * This is a join table, define the relationship between questions and topics is many to many
   *  Question.belongsToMany(Topic, {
      through: "questions_topics",
-     foreignKey: "question_id,
+     foreignKey: "question_id",
      otherKey: "topic_id"
      });
   *  Topic.belongsToMany(Question, {
