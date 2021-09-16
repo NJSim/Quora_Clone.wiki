@@ -1,8 +1,8 @@
-### database configuration
+### database configuration[place holder]
     * "database": "mora_development"
     * "username": "mora_development_app",
     * "password": "password",
-### migration/seeding sequence
+### migration/seeding sequence[place holder]
     * categories
     * users
     * questions
