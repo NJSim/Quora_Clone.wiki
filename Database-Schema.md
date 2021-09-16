@@ -1,6 +1,8 @@
 # Database Schema
-### database name 
-    * mora
+### database configuration
+    * "database": "mora_development"
+    * "username": "mora_development_app",
+    * "password": "password",
 ### migration/seeding sequence
     * topics
     * users
