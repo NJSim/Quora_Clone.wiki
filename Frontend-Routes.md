@@ -22,13 +22,13 @@ This page displays the most recent questions and answers
    - upvote the questions on this page. 
    - menu on the left includes: My questions, My answers buttons.
 * `GET/`
-* `POST/signup`
+
 
 ## `/my-questions`
 ### My questions page
 This page displays the most recent questions posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
-* `GET/signup`
-* `POST/signup`
+* `GET/my-questions`
+
 
 
 
@@ -38,14 +38,3 @@ This page displays the most recent questions posted by the logged in user, as we
 ##  `/questions/:questionId`
 ### Individual question page
 
-## `/`
-### Delete question page
-
-## `/`
-### Edit question page
-
-## `/`
-### Delete answer page
-
-## `/`
-### Edit answer page
