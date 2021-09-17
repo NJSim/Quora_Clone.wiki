@@ -26,7 +26,14 @@
 * Logged in users can upvote or take away your upvote on comments.
 
 ## 6. Production README
-* [placeholder]
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
 
 ## 7. Bonus 1: Order questions by popularity
 * All users can order questions by popularity or post date.
