@@ -58,6 +58,7 @@ This page displays the most recent answers posted by the logged in user, as well
 ##  `/answers/:answerId`
 ### Edit answer page
 This page display a form where you can edit answer.
+* `GET/answers/:answerId/edit`
 * `POST/answers/:answerId/edit`
 
 ##  `/answers/:answerId`
