@@ -23,14 +23,13 @@ This page displays the most recent questions and answers
    - menu on the left includes: My questions, My answers buttons.
 * `GET/`
 
+## `/add-question`
+### Add questions page
 
 ## `/my-questions`
 ### My questions page
 This page displays the most recent questions posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
 * `GET/my-questions`
-
-
-
 
 ##  `/my-answers`
 ### My questions page
