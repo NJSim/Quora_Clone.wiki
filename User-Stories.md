@@ -80,7 +80,7 @@
 ## Search
 
 ### Search Questions
-* As a logged in user, I want to be able to search questions.
+* As an unregistered and unauthorized user, I want to be able to search questions.
   * While on any page of the site:
     * I can find a search box on the navigation bar to enter my question, and the search bar will be able to provide me a list of suggested questions.
       * So I can easily find the relevant questions.
