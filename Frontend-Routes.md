@@ -25,6 +25,8 @@ This page displays the most recent questions and answers
 
 ## `/add-question`
 ### Add question page
+This page displays a form with which a logged in user can craft a new question, as well as 
+### `GET/add-question`
 
 ## `/my-questions`
 ### My questions page
