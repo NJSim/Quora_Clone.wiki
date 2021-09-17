@@ -32,9 +32,9 @@ This page displays the most recent questions posted by the logged in user, as we
 
 
 
-##  '/my-answers'
+##  `/my-answers`
 ### My questions page
 
-##  '/questions/:questionId'
+##  `/questions/:questionId`
 ### Individual question page
 
