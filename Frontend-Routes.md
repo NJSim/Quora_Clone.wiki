@@ -33,12 +33,24 @@ This page displays a form with which a logged in user can craft a new question, 
 This page displays the most recent questions posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
 * `GET/my-questions`
 
-##  `/my-answers`
-### My answers page
-This page displays the most recent answers posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
-* `GET/my-answers`
+##  `/`
+### Edit answer page
+
+##  `/`
+### Delete answer page
 
 ##  `/questions/:questionId`
 ### Individual question page
 This page displays the question clicked by logged in user or non-logged in user, as well as a navigation bar.
 * `GET/questions/:questionId`
+
+##  `/my-answers`
+### My answers page
+This page displays the most recent answers posted by the logged in user, as well as a navigation bar with add question and logout buttons for logged in user. Logged in user have menu on the left includes: My questions, My answers buttons.
+* `GET/my-answers`
+
+##  `/`
+### Edit question page
+
+##  `/`
+### Delete question page
