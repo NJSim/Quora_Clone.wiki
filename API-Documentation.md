@@ -4,6 +4,7 @@
 * add questions: `POST /questions`
 * update a question: `PUT /questions/:id`
 * delete a question: `DELETE /questions/:id`
+* search question: `POST /questions/search` (return json data)
 
 ## Answers
 * answer a question: `POST /questions/:questionId/answers`
