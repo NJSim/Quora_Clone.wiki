@@ -26,7 +26,8 @@ This page displays the most recent questions and answers
 ## `/add-question`
 ### Add question page
 This page displays a form with which a logged in user can craft a new question, as well as 
-* `GET/add-question`
+* `GET /add-question`
+* `POST /add-question`
 
 ## `/my-questions`
 ### My questions page
@@ -36,12 +37,13 @@ This page displays the most recent questions posted by the logged in user, as we
 ##  `/questions/:questionId`
 ### Edit question page
 This page display a form where you can edit question.
-* `PUT/questions/:questionId`
+* `GET/questions/:questionId/edit`    
+* `POST/questions/:questionId/edit`
 
 ##  `/questions/:questionId`
 ### Delete question page
 This page display a confirmation page to delete the question.
-* `DELETE/questions/:questionId`
+* `POST/questions/:questionId/delete`
 
 ##  `/questions/:questionId`
 ### Individual question page
@@ -56,9 +58,9 @@ This page displays the most recent answers posted by the logged in user, as well
 ##  `/answers/:answerId`
 ### Edit answer page
 This page display a form where you can edit answer.
-* `PUT/answers/:answerId`
+* `POST/answers/:answerId/edit`
 
 ##  `/answers/:answerId`
 ### Delete answer page
 This page display a confirmation page to delete the answer.
-* `DELETE/answers/:answerId`
+* `POST/answers/:answerId/delete`
