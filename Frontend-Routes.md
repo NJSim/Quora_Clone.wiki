@@ -32,7 +32,7 @@ This page displays the most recent questions posted by the logged in user, as we
 * `GET/my-questions`
 
 ##  `/my-answers`
-### My questions page
+### My answers page
 
 ##  `/questions/:questionId`
 ### Individual question page
