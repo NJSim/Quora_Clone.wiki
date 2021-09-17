@@ -21,17 +21,14 @@
 * Logged in users can search questions by tags.
 * Logged in users can search questions by keywords (regex).
 
-## 5. Topics/Tags
-* Logged in users can choose tags assigned to their questions.
-* Logged in users can edit and delete their own tags.
-* When posting questions, users are prompted to choose 1 or more tags.
+## 5. Upvotes
+* Logged in users can upvote or downvote questions.
+* Logged in users can upvote or downvote answers.
 
 ## 6. Production README
 * [placeholder]
 
-## 7. Bonus 1: Upvotes, order questions by popularity
-* Logged in users can upvote or downvote questions.
-* Logged in users can upvote or downvote answers.
+## 7. Bonus 1: Order questions by popularity
 * All users can order questions by popularity or post date.
 
 ## 8. Bonus 2: Replies to comments
