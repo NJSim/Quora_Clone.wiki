@@ -24,7 +24,7 @@ This page displays the most recent questions and answers
 * `GET/`
 
 ## `/add-question`
-### Add questions page
+### Add question page
 
 ## `/my-questions`
 ### My questions page
