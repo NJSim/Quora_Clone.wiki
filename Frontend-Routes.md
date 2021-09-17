@@ -40,5 +40,5 @@ This page displays the most recent answers posted by the logged in user, as well
 
 ##  `/questions/:questionId`
 ### Individual question page
-This page displays the questions clicked by logged in user or non-logged in user, as well as a navigation bar.
+This page displays the question clicked by logged in user or non-logged in user, as well as a navigation bar.
 * `GET/questions/:questionId`
