@@ -21,7 +21,7 @@ This page displays the most recent questions and answers
    - navigation bar: add question and logout buttons, search bar
    - upvote the questions on this page. 
    - menu on the left includes: My questions, My answers buttons.
-* `GET/signup`
+* `GET/`
 * `POST/signup`
 
 ## `/my-questions`
