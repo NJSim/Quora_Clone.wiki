@@ -22,8 +22,8 @@
 * Logged in users can search questions by keywords (regex).
 
 ## 5. Upvotes
-* Logged in users can upvote or downvote questions.
-* Logged in users can upvote or downvote answers.
+* Logged in users can upvote or take away your upvote on questions.
+* Logged in users can upvote or take away your upvote on comments.
 
 ## 6. Production README
 * [placeholder]
