@@ -34,10 +34,10 @@ This page displays the most recent questions posted by the logged in user, as we
 * `GET/my-questions`
 
 ##  `/`
-### Edit answer page
+### Edit question page
 
 ##  `/`
-### Delete answer page
+### Delete question page
 
 ##  `/questions/:questionId`
 ### Individual question page
@@ -50,7 +50,7 @@ This page displays the most recent answers posted by the logged in user, as well
 * `GET/my-answers`
 
 ##  `/`
-### Edit question page
+### Edit answer page
 
 ##  `/`
-### Delete question page
+### Delete answer page
