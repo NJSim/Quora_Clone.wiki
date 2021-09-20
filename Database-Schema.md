@@ -58,6 +58,12 @@
 | question_id  | int  | fk, references questions table(id), not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+* user_id is foreign key, references user table(id), relation is one to many 
+  * One vote belongs to one user
+  * One user has many votes
+* question_id is foreign key, references question table(id), relation is one to many 
+  * One vote belongs to one question
+  * One question has many votes
 
 ## `answers_votes`
 | column name  | data type | details |
@@ -67,6 +73,12 @@
 | answer_id  | int  | fk, references answers table(id), not null |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
+* user_id is foreign key, references user table(id), relation is one to many 
+  * One vote belongs to one user
+  * One user has many votes
+* answer_id is foreign key, references answer table(id), relation is one to many 
+  * One vote belongs to one answer
+  * One answer has many votes
 
 
 
