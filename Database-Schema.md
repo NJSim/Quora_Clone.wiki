@@ -26,7 +26,6 @@
 | id  | int  | pk, not null, unique  |
 | user_id  | int  | fk, references users table(id), not null |
 | title | text | not null, max length 1000 |
-| votes | int | default 0, not negative |
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id is foreign key, references user table(id), relation is one to many 
@@ -36,11 +35,10 @@
 ## `answers`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
-|id  | int  | pk, not null, unique  |
+| id  | int  | pk, not null, unique  |
 | user_id  | int  | fk, references users table(id), not null |
 | question_id  | int  | fk, references questions table(id), not null |
 | content | text  | not null  |
-| votes | int | default 0|
 | created_at | timestamp | not null |
 | updated_at | timestamp | not null |
 * user_id is foreign key, references user table(id), relation is one to many 
