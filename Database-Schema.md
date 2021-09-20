@@ -32,6 +32,7 @@
 * user_id is foreign key, references user table(id), relation is one to many 
   * One question belongs to one user
   * One user has many questions
+
 ## `answers`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
@@ -48,6 +49,29 @@
 * question_id is foreign key, references question table(id), relation is one to many 
   * One answer belongs to one question
   * One question has many answers
+
+## `questions_votes`
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | int  | pk, not null, unique  |
+| user_id  | int  | fk, references users table(id), not null |
+| question_id  | int  | fk, references questions table(id), not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+## `answers_votes`
+| column name  | data type | details |
+| ------------- | ------------- | ------------- |
+| id  | int  | pk, not null, unique  |
+| user_id  | int  | fk, references users table(id), not null |
+| answer_id  | int  | fk, references answers table(id), not null |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
+
+
+
+### BONUS BELOW
+
 ## `comments`
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
