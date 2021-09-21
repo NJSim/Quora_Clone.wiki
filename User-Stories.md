@@ -39,7 +39,6 @@
   * While on any page of the site: 
     * I can find the "Add question" button on the top right end of the navigation bar.
     * I can click on the "Add question" button and it will take me to the `/new-question` page, where a modal will show up with a field to enter my question.
-    * I can select predefined topics about my question below. 
     * BONUS: While entering my question, a dropdown will show below the questions field to suggest similar questions.
 
 ### Update Questions
@@ -48,8 +47,7 @@
 
 ### Delete Questions
 * As a logged in user, I want to be able to delete my questions.
-  * When I'm on the `/` page:
-    * I can delete questions through the 'my questions' button.
+  * When I'm on the `/` page, I can delete questions through the 'my questions' button.
 
 ### View All Questions
 * As a logged in user, I want to be able to view all my questions.
