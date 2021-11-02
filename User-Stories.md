@@ -32,6 +32,27 @@
     * I can log out of my account and be redirected to a page displaying login page.
       * So that I can easily log out to keep my information secure.
 
+## Spots
+### View Spots
+* As a logged in user, I want to be able to.....
+### Create Spots
+### Update Spots
+### Delete Spots
+
+## Bookings
+### View Bookings
+### Create Bookings
+### Update Bookings
+### Delete Bookings
+
+## Reviews
+### View Reviews
+### Create Reviews
+### Update Bookings
+### Delete Reviews
+
+
+
 ## Questions
 
 ### Create Questions
